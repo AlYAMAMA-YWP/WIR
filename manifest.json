@@ -1,0 +1,21 @@
+{
+  "name": "WIR Tracking & Project GIS — Al Sawary",
+  "short_name": "Al Sawary WIR",
+  "description": "نظام متابعة طلبات الفحص (WIR) وخريطة شبكة الصرف وتصاريح العمل — حي الصواري",
+  "start_url": "/WIR/",
+  "scope": "/WIR/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0B2545",
+  "theme_color": "#0B2545",
+  "dir": "auto",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "/WIR/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
